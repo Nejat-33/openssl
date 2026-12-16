@@ -1,0 +1,16 @@
+bash tests/run_tests.sh
+PASS: keygen 2048
+PASS: keygen 3072
+PASS: keygen refuses overwrite
+PASS: private key mode is 600
+PASS: invalid key size rejected
+PASS: encrypt
+PASS: decrypt
+PASS: round trip matches
+PASS: wrong private key fails
+PASS: wrong passphrase fails
+PASS: oversized message rejected
+PASS: tampered ciphertext fails
+PASS: OAEP is randomized
+
+ALL TESTS PASSED

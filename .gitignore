@@ -1,0 +1,4 @@
+bin/
+keys/
+data/*.enc
+data/*dec
